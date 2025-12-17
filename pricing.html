@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing - PaperHub</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/pricing.css">
+</head>
+<body>
+  <!-- 导航栏 -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="navbar-logo">
+        <img src="img/paperhub-logo.jpg" alt="PaperHub Logo" class="logo-img">
+        <h1>PaperHub</h1>
+      </div>
+      <div class="navbar-links">
+        <a href="index.html">Home</a>
+        <a href="pricing.html" class="active">Pricing</a>
+        <a href="case-study.html">Case Studies</a>
+        <a href="login.html" class="btn btn-login">Log In</a>
+        <a href="signup.html" class="btn btn-signup">Sign Up</a>
+      </div>
+      <div class="navbar-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 定价标题区域 -->
+  <section class="pricing-header">
+    <div class="container">
+      <h1 class="section-title">Simple, Transparent Pricing</h1>
+      <p class="pricing-subtitle">Choose the plan that fits your research needs. All plans include a 14-day free trial for paid tiers.</p>
+      
+      <!-- 价格切换 -->
+      <div class="pricing-toggle">
+        <span>Monthly</span>
+        <label class="toggle-switch">
+          <input type="checkbox" id="pricing-switch">
+          <span class="slider"></span>
+        </label>
+        <span>Annual <span class="save-badge">Save 17%</span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 定价计划卡片 -->
+  <section class="pricing-plans">
+    <div class="container">
+      <div class="plans-grid">
+        <!-- 基础版 -->
+        <div class="card plan-card">
+          <h3>Basic</h3>
+          <div class="plan-price">
+            <span class="price">$0</span>
+            <span class="period">/month</span>
+          </div>
+          <p class="plan-description">Perfect for individual researchers getting started.</p>
+          <ul class="plan-features">
+            <li>Up to 5 publications</li>
+            <li>Basic analytics</li>
+            <li>Personal profile page</li>
+            <li>Standard support</li>
+          </ul>
+          <a href="signup.html" class="btn plan-btn">Get Started Free</a>
+        </div>
+
+        <!-- 专业版 -->
+        <div class="card plan-card popular">
+          <div class="popular-badge">Most Popular</div>
+          <h3>Professional</h3>
+          <div class="plan-price">
+            <span class="price" id="pro-price">$4</span>
+            <span class="period">/month</span>
+          </div>
+          <p class="plan-description">Ideal for active researchers and academics.</p>
+          <ul class="plan-features">
+            <li>Unlimited publications</li>
+            <li>Real-time citation tracking</li>
+            <li>AI collaboration matching (basic)</li>
+            <li>Advanced analytics dashboard</li>
+            <li>Priority support</li>
+            <li>Export to BibTeX/RIS/CSV</li>
+          </ul>
+          <a href="#" class="btn plan-btn">Subscribe Now</a>
+        </div>
+
+        <!-- 机构版 -->
+        <div class="card plan-card">
+          <h3>Institutional</h3>
+          <div class="plan-price">
+            <span class="price" id="inst-price">$3,000</span>
+            <span class="period">/year</span>
+          </div>
+          <p class="plan-description">For universities and research teams (up to 50 users).</p>
+          <ul class="plan-features">
+            <li>All Professional features</li>
+            <li>Institution admin dashboard</li>
+            <li>Team collaboration tools</li>
+            <li>Custom branding</li>
+            <li>Dedicated account manager</li>
+            <li>Institutional repository integration</li>
+          </ul>
+          <a href="#" class="btn plan-btn">Request Quote</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 机构报价表单 -->
+  <section class="institutional-quote">
+    <div class="container">
+      <div class="quote-card">
+        <h2>Need a Custom Plan?</h2>
+        <p>Contact our sales team to discuss tailored solutions for your organization's unique needs.</p>
+        <form id="quote-form" class="quote-form">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Work Email</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+              <label for="institution">Institution/Organization</label>
+              <input type="text" id="institution" name="institution" required>
+            </div>
+            <div class="form-group">
+              <label for="users">Estimated Number of Users</label>
+              <select id="users" name="users" required>
+                <option value="">Select</option>
+                <option value="1-10">1-10</option>
+                <option value="11-50">11-50</option>
+                <option value="51-100">51-100</option>
+                <option value="100+">100+</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="message">Additional Requirements</label>
+            <textarea id="message" name="message" rows="4"></textarea>
+          </div>
+          <button type="submit" class="btn btn-attract">Submit Request</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 常见问题 -->
+  <section class="faq">
+    <div class="container">
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <div class="faq-items">
+        <div class="faq-item">
+          <button class="faq-question">Can I upgrade or downgrade my plan later?</button>
+          <div class="faq-answer">
+            <p>Yes, you can upgrade or downgrade your plan at any time. Upgrades take effect immediately, while downgrades will take effect at the end of your current billing cycle. You will receive a prorated credit for any unused time if you downgrade from an annual plan.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Do you offer discounts for educational institutions?</button>
+          <div class="faq-answer">
+            <p>Yes, we offer special pricing for non-profit educational institutions and research organizations. Contact our sales team to learn more about our academic discounts and grant-eligible pricing options.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">How secure is my data on PaperHub?</button>
+          <div class="faq-answer">
+            <p>We take data security seriously. All sensitive data is end-to-end encrypted, and we conduct regular security audits and penetration testing. PaperHub is fully compliant with GDPR and CCPA regulations, and we offer daily automated backups with 30-day retention.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Can I import my existing publications?</button>
+          <div class="faq-answer">
+            <p>Yes, you can bulk upload PDFs with automatic metadata extraction, or import publications directly using DOI/ISBN. We also support integration with CrossRef, ORCID, PubMed, and Google Scholar for seamless data transfer.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-links">
+        <div class="footer-column">
+          <h3>Contact Us</h3>
+          <a href="tel">📞 +86 123 4567 8910</a>
+          <a href="email">✉️ paperhub@paperhub.com</a>
+          <a href="address" target="_blank">📍 No. 399, Binshui Xi Road, Xiqing District, Tianjin, China</a>
+        </div>
+  
+        <div class="footer-column">
+          <h3>Product</h3>
+          <a href="pricing.html">Pricing</a>
+          <a href="case-study.html">Case Studies</a>
+        </div>
+  
+        <div class="footer-column">
+          <h3>About Us</h3>
+          <p class="aboutus"><strong>PaperHub</strong> provides <strong>intelligent tools</strong> for the modern
+            researcher. We help you effortlessly manage publications, track real-time impact, and find ideal
+            collaborators—turning administrative burdens into opportunities for <strong>growth</strong>.</p>
+        </div>
+      </div>
+  
+      <div class="footer-bottom">
+        <p>&copy; 2025 PaperHub. All rights reserved.</p>
+        <div class="social-links">
+          <a href="#" title="WeChat"><img src="img/wechat logo.png" alt="WeChat"></a>
+          <a href="#" title="Weibo"><img src="img/weibo logo.png" alt="Weibo"></a>
+          <a href="#" title="LinkedIn"><img src="img/Linkedin logo.png" alt="LinkedIn"></a>
+          <a href="#" title="GitHub"><img src="img/github logo.png" alt="GitHub"></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/pricing.js"></script>
+</body>
+</html>

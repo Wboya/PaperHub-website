@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - PaperHub</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/auth.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-logo">
+                <img src="img/paperhub-logo.jpg" alt="PaperHub Logo" class="logo-img">
+                <h1>PaperHub</h1>
+            </div>
+            <div class="navbar-links">
+                <a href="index.html">Home</a>
+                <a href="pricing.html">Pricing</a>
+                <a href="case-study.html">Case Studies</a>
+                <a href="login.html" class="btn btn-login">Log In</a>
+                <a href="signup.html" class="btn btn-signup active">Sign Up</a>
+            </div>
+            <div class="navbar-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 注册表单部分 -->
+    <main class="auth-container">
+        <div class="auth-wrapper">
+            <div class="auth-left">
+                <div class="auth-content">
+                    <h1>Join PaperHub Today</h1>
+                    <p class="auth-subtitle">Start your free trial and streamline your research workflow.</p>
+
+                    <form id="signupForm" class="auth-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name</label>
+                                <input type="text" id="firstName" name="firstName" placeholder="Joe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name</label>
+                                <input type="text" id="lastName" name="lastName" placeholder="Taylor" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <div class="input-with-icon">
+                                <i class="fas fa-envelope"></i>
+                                <input type="email" id="email" name="email" placeholder="your.email@institution.edu"
+                                    required>
+                            </div>
+                            <p class="input-hint">Use your institutional email for faster verification</p>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="institution">Institution</label>
+                            <div class="input-with-icon">
+                                <i class="fas fa-university"></i>
+                                <input type="text" id="institution" name="institution" placeholder="Peking University"
+                                    required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="department">Department / Field</label>
+                            <div class="input-with-icon">
+                                <i class="fas fa-flask"></i>
+                                <input type="text" id="department" name="department" placeholder="Computer Science"
+                                    required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="password">Create Password</label>
+                            <div class="input-with-icon">
+                                <i class="fas fa-lock"></i>
+                                <input type="password" id="password" name="password" placeholder="At least 8 characters"
+                                    required>
+                                <button type="button" class="toggle-password" id="togglePassword">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                            </div>
+                            <div class="password-strength">
+                                <div class="strength-bar">
+                                    <span class="strength-segment"></span>
+                                    <span class="strength-segment"></span>
+                                    <span class="strength-segment"></span>
+                                    <span class="strength-segment"></span>
+                                </div>
+                                <span class="strength-text">Password strength: <span
+                                        id="strengthText">Weak</span></span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="confirmPassword">Confirm Password</label>
+                            <div class="input-with-icon">
+                                <i class="fas fa-lock"></i>
+                                <input type="password" id="confirmPassword" name="confirmPassword"
+                                    placeholder="Confirm your password" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="userType">I am primarily a:</label>
+                            <div class="radio-group">
+                                <label class="radio-option">
+                                    <input type="radio" name="userType" value="researcher" checked>
+                                    <span>Researcher / Faculty</span>
+                                </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="userType" value="phd">
+                                    <span>PhD Student / Postdoc</span>
+                                </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="userType" value="institution">
+                                    <span>Institutional Admin</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-group terms-group">
+                            <input type="checkbox" id="terms" name="terms" required>
+                            <label for="terms">I agree to PaperHub's <a href="terms.html">Terms of Service</a> and <a
+                                    href="privacy.html">Privacy Policy</a></label>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="checkbox" id="newsletter" name="newsletter">
+                            <label for="newsletter">Send me product updates, tips, and research resources
+                                (optional)</label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-auth">Create Free Account</button>
+                    </form>
+
+                    <div class="auth-divider">
+                        <span>or sign up with</span>
+                    </div>
+
+                    <div class="social-login">
+                        <button type="button" class="btn-social google">
+                            <i class="fab fa-google"></i>
+                            <span>Google</span>
+                        </button>
+                        <button type="button" class="btn-social orcid">
+                            <i class="fab fa-orcid"></i>
+                            <span>ORCID</span>
+                        </button>
+                    </div>
+
+                    <p class="auth-footer">
+                        Already have an account? <a href="login.html">Log in here</a>
+                    </p>
+                </div>
+            </div>
+
+            <div class="auth-right">
+                <div class="auth-features">
+                    <h2>What you'll get with PaperHub</h2>
+                    <div class="feature-item">
+                        <i class="fas fa-file-alt"></i>
+                        <div>
+                            <h3>Manage Publications</h3>
+                            <p>Import, organize, and showcase your research outputs in one place.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-chart-line"></i>
+                        <div>
+                            <h3>Track Impact</h3>
+                            <p>Monitor citations, downloads, and altmetrics in real-time.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-users"></i>
+                        <div>
+                            <h3>Find Collaborators</h3>
+                            <p>Connect with researchers based on complementary expertise.</p>
+                        </div>
+                    </div>
+
+                    <h2>Start Your Free Trial</h2>
+                    <div class="plan-card">
+                        <h3>Free 14-Day Trial</h3>
+                        <p class="plan-price">$0<span>/month</span></p>
+                        <ul class="plan-features">
+                            <li>Full access to all features</li>
+                            <li>Unlimited publications</li>
+                            <li>AI collaborator matching</li>
+                            <li>Real-time impact tracking</li>
+                            <li>Basic analytics dashboard</li>
+                        </ul>
+                        <p class="plan-note">No credit card required to start</p>
+                    </div>
+
+                    <div class="info-out">
+                        <p class="aboutus"><strong>PaperHub</strong> provides <strong>intelligent tools</strong> for the
+                            modern researcher.
+                            We help you effortlessly manage publications, track real-time impact, and find ideal
+                            collaborators—turning
+                            administrative burdens into opportunities for <strong>growth</strong>.</p>
+                        <p>Designed for the needs of <strong>top</strong> research institutions.</p>
+                        <p><strong>Sign up</strong> in 60 seconds to unlock core tools and take control of your research impact.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <a href="tel">📞 +86 123 4567 8910</a>
+                    <a href="email">✉️ paperhub@paperhub.com</a>
+                    <a href="address" target="_blank">📍 No. 399, Binshui Xi Road, Xiqing District, Tianjin, China</a>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Product</h3>
+                    <a href="pricing.html">Pricing</a>
+                    <a href="case-study.html">Case Studies</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 PaperHub. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#" title="WeChat"><img src="img/wechat logo.png" alt="WeChat"></a>
+                    <a href="#" title="Weibo"><img src="img/weibo logo.png" alt="Weibo"></a>
+                    <a href="#" title="LinkedIn"><img src="img/Linkedin logo.png" alt="LinkedIn"></a>
+                    <a href="#" title="GitHub"><img src="img/github logo.png" alt="GitHub"></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/auth.js"></script>
+</body>
+
+</html>

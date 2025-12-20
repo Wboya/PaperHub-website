@@ -48,8 +48,16 @@
 
 .navbar-logo h1 {
   margin: 0;
+  margin-left: 8px;
   line-height: 1;
 }
+
+.logo-link {
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    color: inherit;
+  }
 
 .navbar-links {
   display: flex;
